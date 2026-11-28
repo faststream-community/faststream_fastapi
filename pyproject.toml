@@ -84,14 +84,14 @@ testing = [
     "pytest-timeout==2.4.0",
     "pytest-cov==7.1.0",
     "covdefaults==2.3.0",
-    "syrupy==7.0.2",
+    "syrupy==7.0.3",
     { include-group = "testing-dependencies" },
 ]
 testing-dependencies = [
     "httpx2==2.16.2",
     "asgi_lifespan==2.1.0",
     "faststream[rabbit,kafka,confluent,nats,redis,mqtt]>=0.7.0",
-    "pyyaml==6.0.3",
+    "pyyaml==6.0.4",
 ]
 
 dev = [
